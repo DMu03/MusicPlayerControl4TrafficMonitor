@@ -3,7 +3,7 @@
 [简体中文](README.md)
 
 A TrafficMonitor plugin for Music Players on Windows. It shows the track title and artist on the taskbar, with controls for playback, skipping tracks and toggling desktop lyrics.
-
+Supports Qplayer. Now. PRs for other players are welcome.
 ![Track first](docs/preview.png) ![Controls first](docs/preview-on.png)
 
 ## Installation
