@@ -1,0 +1,21 @@
+#define IDD_OPTIONS 101
+#define IDC_TRACK 1001
+#define IDC_ARTIST 1002
+#define IDC_PREV 1010
+#define IDC_PLAY 1011
+#define IDC_NEXT 1012
+#define IDC_LYRICS 1013
+#define IDC_WIDTH 1020
+#define IDC_BUTTON_WIDTH 1021
+#define IDC_HINT 1022
+#define IDC_RESET 1023
+
+#define IDC_ORDER 1030
+#define IDC_UP 1031
+#define IDC_DOWN 1032
+#define IDC_WIDTH_MODE 1033
+#define IDC_SCROLL 1034
+#define IDC_SPEED 1035
+#define IDC_AUTO_GAP 1036
+#define IDC_GAP 1037
+#define IDC_GAP_VALUE 1038
