@@ -8,7 +8,7 @@ A TrafficMonitor plugin for Music Players on Windows. It shows the track title a
 
 ## Installation
 
-1. Download the x64 ZIP from Releases, extract it and quit TrafficMonitor.
+1. Download from Releases, quit TrafficMonitor.
 2. Copy `MusicPlayerControl.dll` into the `plugins` folder next to `TrafficMonitor.exe`.
 3. Start TrafficMonitor. Right-click its taskbar area and select **Display items → 音乐控制** (Music controls).
 
@@ -23,4 +23,4 @@ Right-click the title or a button and select **MusicPlayerControl4TrafficMonitor
 
 ## Contributing
 
-Pull requests for NetEase Cloud Music, Apple Music, Spotify and other players are welcome. See the [adapter guide](docs/adapters.md#adding-a-player) for build instructions and examples.
+Pull requests for Apple Music, Spotify or other players are welcome. See the [adapter guide](docs/adapters.md#adding-a-player) for build instructions and examples.
