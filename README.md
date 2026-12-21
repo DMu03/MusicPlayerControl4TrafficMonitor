@@ -3,7 +3,7 @@
 [English](readmeEN.md)
 
 在 TrafficMonitor 任务栏中显示音乐的歌名和歌手，支持切歌、播放、暂停和开关桌面歌词。
-
+只适配了QQ音乐，欢迎PR~
 ![曲目在前](docs/preview.png) ![按钮在前](docs/preview-on.png)
 
 ## 安装
