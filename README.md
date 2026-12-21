@@ -8,11 +8,8 @@
 
 ## 安装
 
-1. 从 Releases 下载 x64 版，解压并退出 TrafficMonitor。
-2. 将 `MusicPlayerControl.dll` 放入 `TrafficMonitor.exe` 所在目录下的 `plugins` 文件夹。
-3. 启动 TrafficMonitor，右键任务栏监控区域，在「显示项目」中勾选「音乐控制」。
-
-点击「词」可开关桌面歌词。字上有斜线表示已关闭。
+1. 从 Releases `MusicPlayerControl.dll` 放入 `TrafficMonitor.exe` 所在目录下的 `plugins` 文件夹。
+2. 启动 TrafficMonitor，右键任务栏监控区域，在「显示项目」中勾选「音乐控制」。
 
 ## 设置
 
